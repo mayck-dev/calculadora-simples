@@ -1,8 +1,8 @@
-  # 🧮 Calculadora Simples em Python
+ # 🧮 Calculadora Simples em Python
 Este projeto implementa uma **calculadora Básica** em Python, capaz de realizar as quatro operações matemáticas fundamentais: **adição, subtração, multiplicação e divisão**.
 
 
-  ## 🚀 Funcionalidades
+ ## 🚀 Funcionalidades
 - Adição (+)
 - Subtração (-)
 - Multiplicação (*)
@@ -10,7 +10,7 @@ Este projeto implementa uma **calculadora Básica** em Python, capaz de realizar
 - Mensagens de erro para **operações inválidas**
 
 
-  ## 🧩 Estrutura do Código
+ ## 🧩 Estrutura do Código
 O programa solicita ao usuário:
 1. A operação desejada (+, -, *, /);
 2. O primeiro número;
@@ -26,12 +26,13 @@ Em seguida, ele processa a operação e exibe o resultado formatado na tela.
  O resultado da soma é: 8.0
 
 
-   ## 💻 Tecnologias Utilizadas
+ ## 💻 Tecnologias Utilizadas
+
  - **Linguagem:** Python 3
 
 
 
-   ## 📦 Como Executar o Projeto
+ ## 📦 Como Executar o Projeto
  1. Certifique-se de ter o **Python 3** instalado em seu computador. - Para verificar, execute:
 bash
      python --version
